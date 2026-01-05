@@ -2,7 +2,11 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+.DS_Store
+.idea/ML_Health_Insurance_Premium_Price-Prediction.iml
+.idea/inspectionProfiles/
+.idea/modules.xml
+.idea/vcs.xml
 # C extensions
 *.so
 
